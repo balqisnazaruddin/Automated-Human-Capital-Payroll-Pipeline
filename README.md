@@ -8,7 +8,7 @@ Manual attendance logs and fragmented time-tracking data created major bottlenec
 * **The Fix:** Engineered an end-to-end automated HR pipeline that transforms daily multi-shift workforce attendance logs into dynamic, error-free corporate payslips.
 
 ## 📊 Project Files & Documentation
-* 📎 **[Download Live Excel Worksheet - PROJECT 3 PAYROLL](PROJECT%203%20-%20PAYROLL.xlsx)**
+* 📎 **[Download Live Excel Worksheet - PROJECT 3 PAYROLL](PROJECT%203.xlsx)**
 * 📄 **[Open & View Project Presentation Deck (PDF)](PROJECT%203.pdf)**
 
 ## 🎯 Quantifiable Business Impact
